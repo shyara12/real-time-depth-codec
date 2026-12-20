@@ -1,0 +1,144 @@
+{
+  "Redwood": [
+    {
+      "accepted_cells": 141,
+      "unknown_pixels": 40071,
+      "counts": [
+        [
+          693,
+          928
+        ],
+        [
+          3820,
+          4600
+        ],
+        [
+          3089,
+          3844
+        ]
+      ],
+      "distinct_pairs": 9372,
+      "new_ties": {
+        "4": 902,
+        "8": 56
+      }
+    },
+    {
+      "accepted_cells": 144,
+      "unknown_pixels": 39472,
+      "counts": [
+        [
+          682,
+          959
+        ],
+        [
+          3917,
+          4889
+        ],
+        [
+          3171,
+          3953
+        ]
+      ],
+      "distinct_pairs": 9801,
+      "new_ties": {
+        "4": 952,
+        "8": 68
+      }
+    },
+    {
+      "accepted_cells": 145,
+      "unknown_pixels": 39017,
+      "counts": [
+        [
+          667,
+          967
+        ],
+        [
+          3932,
+          4918
+        ],
+        [
+          3153,
+          4090
+        ]
+      ],
+      "distinct_pairs": 9975,
+      "new_ties": {
+        "4": 1138,
+        "8": 50
+      }
+    },
+    {
+      "accepted_cells": 145,
+      "unknown_pixels": 38580,
+      "counts": [
+        [
+          806,
+          1086
+        ],
+        [
+          3908,
+          4810
+        ],
+        [
+          3083,
+          4116
+        ]
+      ],
+      "distinct_pairs": 10012,
+      "new_ties": {
+        "4": 1142,
+        "8": 71
+      }
+    },
+    {
+      "accepted_cells": 145,
+      "unknown_pixels": 38149,
+      "counts": [
+        [
+          915,
+          1209
+        ],
+        [
+          3924,
+          4779
+        ],
+        [
+          3008,
+          4015
+        ]
+      ],
+      "distinct_pairs": 10003,
+      "new_ties": {
+        "4": 1203,
+        "8": 65
+      }
+    }
+  ],
+  "TUM": [
+    {
+      "accepted_cells": 124,
+      "unknown_pixels": 62920,
+      "counts": [
+        [
+          794,
+          1128
+        ],
+        [
+          3829,
+          3970
+        ],
+        [
+          2145,
+          2175
+        ]
+      ],
+      "distinct_pairs": 7273,
+      "new_ties": {
+        "4": 1466,
+        "8": 85
+      }
+    }
+  ]
+}
